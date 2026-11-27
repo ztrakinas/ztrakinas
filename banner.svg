@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="Luiz Pusch, web developer and founder of ArcTech">
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0D0D0D"/>
+      <stop offset="0.55" stop-color="#0D0D0D" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#0D0D0D" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="1" r="0.55">
+      <stop offset="0" stop-color="#FF5C1F" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#FF5C1F" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <clipPath id="card"><rect width="1280" height="340" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1280" height="340" fill="#0D0D0D"/>
+    <rect width="1280" height="340" fill="url(#grid)"/>
+    <rect width="1280" height="340" fill="url(#glow)"/>
+    <!-- ArcTech symbol, cropped at the bottom right -->
+    <g transform="translate(1040 345) scale(1.25)">
+      <path d="M-128.6 -25A131 131 0 0 1 128.6 -25" fill="none" stroke="#FF5C1F" stroke-width="60" stroke-linecap="round"/>
+      <circle cx="0" cy="-23" r="40" fill="#F4F1EE"/>
+    </g>
+    <rect width="760" height="340" fill="url(#fade)"/>
+    <g font-family="'Plus Jakarta Sans','Inter','Segoe UI',Helvetica,Arial,sans-serif">
+      <text x="72" y="96" fill="#FF5C1F" font-size="16" font-weight="700" letter-spacing="3">ARCTECH  ·  FOUNDER</text>
+      <text x="70" y="176" fill="#F4F1EE" font-size="72" font-weight="800" letter-spacing="-2.5">Luiz Pusch</text>
+      <text x="72" y="222" fill="#9A948F" font-size="24" font-weight="500">Web developer building fast, mobile-first sites for small businesses.</text>
+      <line x1="72" y1="262" x2="104" y2="262" stroke="#FF5C1F" stroke-width="3"/>
+      <text x="118" y="268" fill="#F4F1EE" font-size="17" font-weight="600" letter-spacing="0.5">Next.js  ·  React  ·  TypeScript</text>
+    </g>
+    <rect x="0.5" y="0.5" width="1279" height="339" rx="23.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  </g>
+</svg>
