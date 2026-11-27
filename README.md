@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" alt="Luiz Pusch, desenvolvedor web e fundador da ArcTech" width="100%">
+  <img src="./banner-ptbr.svg" alt="Luiz Pusch, desenvolvedor web e fundador da ArcTech" width="100%">
 </p>
 
 ### Oi, eu sou o Luiz.
