@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="Luiz Pusch, web developer and founder of ArcTech">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="Luiz Pusch, desenvolvedor web e fundador da ArcTech">
   <defs>
     <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#0D0D0D"/>
@@ -18,16 +18,16 @@
     <rect width="1280" height="340" fill="#0D0D0D"/>
     <rect width="1280" height="340" fill="url(#grid)"/>
     <rect width="1280" height="340" fill="url(#glow)"/>
-    <!-- ArcTech symbol, cropped at the bottom right -->
+    <!-- Símbolo da ArcTech, cortado no canto inferior direito -->
     <g transform="translate(1040 345) scale(1.25)">
       <path d="M-128.6 -25A131 131 0 0 1 128.6 -25" fill="none" stroke="#FF5C1F" stroke-width="60" stroke-linecap="round"/>
       <circle cx="0" cy="-23" r="40" fill="#F4F1EE"/>
     </g>
     <rect width="760" height="340" fill="url(#fade)"/>
     <g font-family="'Plus Jakarta Sans','Inter','Segoe UI',Helvetica,Arial,sans-serif">
-      <text x="72" y="96" fill="#FF5C1F" font-size="16" font-weight="700" letter-spacing="3">ARCTECH  ·  FOUNDER</text>
+      <text x="72" y="96" fill="#FF5C1F" font-size="16" font-weight="700" letter-spacing="3">ARCTECH  ·  FUNDADOR</text>
       <text x="70" y="176" fill="#F4F1EE" font-size="72" font-weight="800" letter-spacing="-2.5">Luiz Pusch</text>
-      <text x="72" y="222" fill="#9A948F" font-size="24" font-weight="500">Web developer building fast, mobile-first sites for small businesses.</text>
+      <text x="72" y="222" fill="#9A948F" font-size="24" font-weight="500">Desenvolvedor web. Sites rápidos, pensados para o celular.</text>
       <line x1="72" y1="262" x2="104" y2="262" stroke="#FF5C1F" stroke-width="3"/>
       <text x="118" y="268" fill="#F4F1EE" font-size="17" font-weight="600" letter-spacing="0.5">Next.js  ·  React  ·  TypeScript</text>
     </g>

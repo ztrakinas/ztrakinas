@@ -1,45 +1,45 @@
 <p align="center">
-  <img src="./banner.svg" alt="Luiz Pusch — Web developer and founder of ArcTech" width="100%">
+  <img src="./banner.svg" alt="Luiz Pusch, desenvolvedor web e fundador da ArcTech" width="100%">
 </p>
 
-### Hi, I'm Luiz.
+### Oi, eu sou o Luiz.
 
-I'm a web developer and IT student, and I run **ArcTech**, a small studio that builds websites for local businesses.
+Sou desenvolvedor web, estudante de TI e fundador da **ArcTech**, um estúdio pequeno que cria sites para negócios locais.
 
-Most of my work is for clinics, studios and service companies that rely on WhatsApp to close sales. The sites are built mobile-first, load fast on low-end phones, and lead the visitor to one action: starting a conversation.
+Trabalho principalmente com clínicas, estúdios e empresas de serviço que fecham vendas pelo WhatsApp. Os sites são pensados primeiro para o celular, carregam rápido mesmo em aparelhos simples e levam o visitante a uma ação: começar uma conversa.
 
 <br>
 
 ### ArcTech
 
-ArcTech designs and builds websites end to end: briefing, design, development, deploy and domain setup.
+A ArcTech cuida do site do começo ao fim: briefing, design, desenvolvimento, publicação e configuração do domínio.
 
-- Mobile-first layouts, checked on desktop and phone before delivery
-- Performance and SEO basics from the start (Lighthouse, structured data, Core Web Vitals)
-- Motion with GSAP and Three.js when the project calls for it
+- Layout pensado para o celular, conferido no computador e no celular antes da entrega
+- Desempenho e SEO desde o início (Lighthouse, dados estruturados e Core Web Vitals)
+- Animações com GSAP e Three.js quando o projeto pede
 
-**Website:** [arctech-sites.vercel.app](https://arctech-sites.vercel.app/)
+**Site:** [arctech-sites.vercel.app](https://arctech-sites.vercel.app/)
 
 <br>
 
-### Stack
+### Tecnologias
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,git,github,vercel,supabase&theme=dark" alt="React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Git, GitHub, Vercel, Supabase" height="44">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,git,github,vercel,supabase&theme=dark" alt="React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Git, GitHub, Vercel e Supabase" height="44">
 </p>
 
 <br>
 
-### Selected work
+### Projetos em destaque
 
-Concept sites built for the ArcTech portfolio. The companies are fictional; client projects stay private.
+Sites conceito feitos para o portfólio da ArcTech. As empresas são fictícias; os projetos de clientes ficam privados.
 
-| Project | What it shows | Live |
+| Projeto | O que mostra | Link |
 | --- | --- | --- |
-| **ArcTech** | Studio portfolio | [arctech-sites.vercel.app](https://arctech-sites.vercel.app/) |
-| **Valença & Moraes** | Law firm concept | [view](https://arctech-valenca-moraes.vercel.app/) |
-| **Navalha** | Barbershop concept with 3D | [view](https://arctech-navalha-barbearia.vercel.app/) |
-| **Equilíbrio Pilates** | Pilates studio concept with 3D | [view](https://arctech-equilibrio-pilates.vercel.app/) |
+| **ArcTech** | Portfólio do estúdio | [arctech-sites.vercel.app](https://arctech-sites.vercel.app/) |
+| **Valença & Moraes** | Conceito para escritório de advocacia | [ver site](https://arctech-valenca-moraes.vercel.app/) |
+| **Navalha** | Conceito para barbearia, com 3D | [ver site](https://arctech-navalha-barbearia.vercel.app/) |
+| **Equilíbrio Pilates** | Conceito para estúdio de pilates, com 3D | [ver site](https://arctech-equilibrio-pilates.vercel.app/) |
 
 <br>
 
